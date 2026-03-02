@@ -1,0 +1,11 @@
+[package]
+name = "expedio"
+version = "0.1.0"
+edition = "2021"
+description = "Gmail inbox processing — read, surface, clear."
+license = "MIT"
+repository = "https://github.com/terry-li-hm/expedio"
+keywords = ["gmail", "inbox", "email", "productivity"]
+categories = ["command-line-utilities"]
+
+[dependencies]
